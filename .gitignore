@@ -1,0 +1,18 @@
+# Environment variables - NEVER upload these
+.env
+
+# Virtual environment - too large to upload
+venv/
+
+# Python cache files - auto-generated, not needed
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
